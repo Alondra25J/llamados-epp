@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#add010">
+<title>Control de Llamados de Atención</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="iconos/icono-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Llamados EPP">
+<meta name="description" content="Registro de llamados de atención y amonestaciones por incumplimiento de seguridad ocupacional.">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="encabezado-fila">
+    <div class="marca">
+      <img src="iconos/favicon.svg" alt="" class="marca-logo">
+      <div class="marca-texto">
+        <strong>Llamados de Atención</strong>
+        <span id="estadoNube" class="estado-nube" title="Estado de sincronización">Local</span>
+      </div>
+    </div>
+    <button id="btnInstalar" class="btn-instalar oculto" type="button">Instalar app</button>
+  </div>
+  <nav class="tabs" id="tabsSuperior"></nav>
+</header>
+
+<main id="contenido" class="contenido" aria-live="polite">
+  <div class="cargando"><div class="spinner"></div><p>Cargando…</p></div>
+</main>
+
+<nav class="nav-inferior" id="navInferior"></nav>
+
+<div id="capaModal" class="capa-modal oculto" role="dialog" aria-modal="true"></div>
+<div id="avisos" class="avisos" aria-live="polite"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
